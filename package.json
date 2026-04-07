@@ -1,0 +1,42 @@
+{
+  "name": "gon-freecss",
+  "version": "1.0.0",
+  "description": "Parse Glaiel's Object Notation (GON) files",
+  "packageManager": "yarn@4.13.0",
+  "type": "module",
+  "main": "dist/cjs/main.js",
+  "module": "dist/esm/main.js",
+  "types": "dist/types/main.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/esm/main.js",
+      "require": "./dist/cjs/main.js",
+      "types": "./dist/types/main.d.ts"
+    }
+  },
+  "keywords": [
+    "parse",
+    "gon",
+    "glaiel"
+  ],
+  "homepage": "https://github.com/arzeh/gon-freecss#readme",
+  "bugs": "https://github.com/arzeh/gon-freecss/issues",
+  "license": "GPL-3.0",
+  "repository": "github:arzeh/gon-freecss",
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "@eslint/json": "^0.13.1",
+    "@stylistic/eslint-plugin": "^5.2.3",
+    "@types/node": "^24.3.0",
+    "eslint": "^9.33.0",
+    "globals": "^16.3.0",
+    "jiti": "^2.5.1",
+    "rolldown": "^1.0.0-rc.13",
+    "tsdown": "^0.14.1",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
